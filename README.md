@@ -4,8 +4,11 @@
 <tr>
   <td valign="center">
     🎓 I am a fullstack web developer.
+    <br/>
     🌱 I am currently Learning Go lang.
+    <br/>
     ✨ I'd love to create different types of WebSites.
+    <br/>
     Check My personal PortfolioL https://kamar-codes.vercel.app/
     
 </td>
